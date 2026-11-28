@@ -1,0 +1,16 @@
+#virtual env
+.venv/
+venv/
+
+# cache files
+__pycache__/
+*py[cod]
+
+# environment variables
+.env
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
