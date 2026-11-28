@@ -4,7 +4,7 @@ venv/
 
 # cache files
 __pycache__/
-*py[cod]
+*.py[cod]
 
 # environment variables
 .env
@@ -15,4 +15,5 @@ Thumbs.db
 .vscode/
 .idea/
 
+# assignment markdown file
 AI intern - AI Take-home Assignment.md
