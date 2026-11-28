@@ -57,7 +57,7 @@ def simple_stem(word):
     return word
 
 def preprocess_text(text, use_stemming=True):
-    """lets lower case thisss, remove punctuation, stop words and then stem"""
+    """Lowercase text, normalize hyphen/punctuation, tokenize, remove stop words and stem them."""
     text = text.lower()
     text = re.sub(r"(?<=\w)-(?=\w)", "", text)
     text = re.sub(r"[^a-z0-9\s]", " ", text)
